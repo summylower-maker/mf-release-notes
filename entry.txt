@@ -1,0 +1,1 @@
+v2.4.1 - Fixed: my alarm now snoozes itself. Known issue: motivation still crashes on Monday mornings.
